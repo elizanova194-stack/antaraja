@@ -1,0 +1,14 @@
+Store-card photos are local reference images. They represent shop categories and are
+not documentation of the named merchants' actual premises, products, or endorsement.
+
+Photos are from Pexels and are used under the Pexels license:
+https://www.pexels.com/license/
+
+- atk-balunijuk.jpg (photo 6192763): https://www.pexels.com/photo/6192763/
+- dd-mart.jpg (photo 20489330): https://www.pexels.com/photo/20489330/
+- jose-sembako.jpg (photo 40897355): https://www.pexels.com/photo/40897355/
+- kedai-kopi.jpg (photo 15801049): https://www.pexels.com/photo/15801049/
+- melia-jaya.jpg (photo 41330825): https://www.pexels.com/photo/41330825/
+- mora-sembako.jpg (photo 16211537): https://www.pexels.com/photo/16211537/
+- sanov-sembako.jpg (photo 4177709): https://www.pexels.com/photo/4177709/
+- warung-asyik.jpg (photo 34156954): https://www.pexels.com/photo/34156954/

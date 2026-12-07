@@ -1,0 +1,19 @@
+AntarAja catalog photos
+
+These locally bundled images are displayed as product references. They are served as downloaded; the product-card layout may crop them to fit. Please retain this file when redistributing the photos.
+
+- ayam-geprek.png — raturecipe, "Ayam geprek"; https://commons.wikimedia.org/wiki/File:Ayam_geprek.png — CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+- ayam-bakar.jpg — Nisa usrifatul, "Ayam bakar"; https://commons.wikimedia.org/wiki/File:Ayam_bakar.jpg — CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+- ayam-goreng.jpg — Wagino 20100516, "Ayam goreng (2)"; https://commons.wikimedia.org/wiki/File:Ayam_goreng_%282%29.JPG — CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+- binder.jpg — Gerald R. Ford Presidential Library and Museum; https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG — public domain in the United States as a U.S. federal government work.
+- coffee.jpg — Julius Schorzman, "A small cup of coffee"; https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG — CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+- earphones.jpg — Berthold Werner, "Earphones BW 2011-12-10 15-49-08"; https://commons.wikimedia.org/wiki/File:Earphones_BW_2011-12-10_15-49-08.JPG — CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+- iced-tea.jpg — Renee Comet / National Cancer Institute, "NCI iced tea"; https://commons.wikimedia.org/wiki/File:NCI_iced_tea.jpg — public domain as a U.S. federal government work.
+- laundry-detergent.jpg — Dquai, "Instructions and information on a laundry detergent bottle by P&G Japan"; https://commons.wikimedia.org/wiki/File:Instructions_and_information_on_a_laundry_detergent_bottle_by_P%26G_Japan.jpg — CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+- liquid-soap.jpg — Ashley Pomeroy, "Dr Bronner's Soap 0522"; https://commons.wikimedia.org/wiki/File:Dr_Bronner%27s_Soap_0522.jpg — CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+- nasi-goreng.jpg — Rizka Budiati, "Nasi Goreng Ikan Asin"; https://commons.wikimedia.org/wiki/File:Nasi_Goreng_Ikan_Asin.jpg — CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+- notebook-pen.jpg — Vanshiikaa, "DCW TaW notebook with pen"; https://commons.wikimedia.org/wiki/File:DCW_TaW_notebook_with_pen.jpg — CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+- orange-juice.jpg — USDA (edited by Arad), "Orange juice 1 edit1"; https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg — public domain.
+- rice-grains.jpg — Earth100, "White, Brown, Red & Wild rice"; https://commons.wikimedia.org/wiki/File:White,_Brown,_Red_%26_Wild_rice.jpg — CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+- soto-ayam.jpg — Sakurai Midori, "Soto ayam"; https://commons.wikimedia.org/wiki/File:Soto_ayam.JPG — CC BY-SA 2.1 Japan: https://creativecommons.org/licenses/by-sa/2.1/jp/
+- usb-c-charger.jpg — James Tamim, "MagSafe and USB-C Cable Charger for iPhone"; https://commons.wikimedia.org/wiki/File:MagSafe_and_USB-C_Cable_Charger_for_iPhone.jpg — CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/

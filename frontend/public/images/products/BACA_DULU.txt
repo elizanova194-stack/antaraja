@@ -1,0 +1,4 @@
+GAMBAR PRODUK ANTARAJA
+
+Gambar produk dipisah satu file JPG per barang. Nama file menggunakan huruf kecil dan garis bawah agar mudah dipanggil dari kode.
+Produk yang sama atau mirip cukup gunakan satu gambar. Beberapa foto merupakan gambar katalog ilustratif hasil AI, bukan bukti kemasan asli dari toko.
